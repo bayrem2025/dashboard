@@ -1,0 +1,74 @@
+.visa-card {
+    width: 184px;
+    flex-shrink: 0;
+    background: #D2E9D9;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    min-height: 200px;
+}
+
+.visa-deco-circle {
+    position: absolute;
+    width: 128px;
+    height: 128px;
+    right: -40px;
+    top: -40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 9999px;
+}
+
+.visa-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.visa-icon-circle {
+    width: 32px;
+    height: 32px;
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visa-label {
+    font-style: italic;
+    font-weight: 700;
+    font-size: 14px;
+    color: #000;
+}
+
+.visa-amount {
+    font-size: 24px;
+    font-weight: 500;
+    color: #000;
+    position: relative;
+    z-index: 1;
+    padding-top: 24px;
+}
+
+.visa-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    position: relative;
+    z-index: 1;
+    padding-top: 16px;
+}
+
+.visa-number,
+.visa-expiry {
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 0.9px;
+    color: #000;
+}

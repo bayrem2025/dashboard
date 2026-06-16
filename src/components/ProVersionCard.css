@@ -1,0 +1,138 @@
+.pro-card {
+    background: rgba(244, 244, 244, 0.29);
+    border: 1px solid #F4F5F7;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.pro-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px 0;
+}
+
+.pro-card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1A1C1E;
+}
+
+.pro-close {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+}
+
+.pro-crystal-area {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 380px;
+    overflow: visible;
+}
+
+.pro-gradient-blur {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    background: linear-gradient(45deg, rgba(203, 255, 77, 0.35) 0%, rgba(162, 253, 253, 0.35) 100%);
+    opacity: 0.6;
+    filter: blur(40px);
+    border-radius: 9999px;
+}
+
+.pro-crystal-img {
+    position: relative;
+    z-index: 1;
+    width: 360px;
+    height: 360px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.pro-advantages {
+    background: linear-gradient(0deg, #F3F3F6 0%, rgba(243, 243, 246, 0) 100%);
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pro-advantages-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pro-advantages-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1A1C1E;
+    letter-spacing: -0.32px;
+}
+
+.pro-dot {
+    width: 13px;
+    height: 13px;
+    background: #434935;
+    border-radius: 50%;
+}
+
+.pro-subtitle {
+    font-size: 16px;
+    color: #434935;
+    line-height: 26px;
+}
+
+.pro-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    background: #CBFF4D;
+    border-radius: 9999px;
+    font-size: 10px;
+    color: #577500;
+    width: fit-content;
+}
+
+.pro-chart-area {
+    background: #E2E2E5;
+    border-radius: 8px;
+    padding: 8px;
+    height: 120px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.pro-chart-area svg {
+    display: block;
+}
+
+.pro-learn-btn {
+    display: flex;
+    align-items: center;
+    padding: 8px 32px;
+    background: #1A1C1E;
+    color: #fff;
+    border: none;
+    border-radius: 9999px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.pro-fine-print {
+    font-size: 10px;
+    color: #434935;
+    font-weight: 700;
+    line-height: 15px;
+}

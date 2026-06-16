@@ -1,0 +1,74 @@
+.total-spent-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.ts-body {
+    display: flex;
+    gap: 24px;
+    flex: 1;
+    min-height: 0;
+}
+
+.ts-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 130px;
+}
+
+.ts-down {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.ts-divider {
+    border-top: 1px solid #F9FAFB;
+    margin: 8px 0;
+}
+
+.ts-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 11px;
+    color: #000;
+}
+
+.ts-meta strong {
+    font-weight: 700;
+}
+
+.ts-chart {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ts-tooltip {
+    position: absolute;
+    top: 30px;
+    left: 43%;
+    background: #CBFF4D;
+    color: #000;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 9999px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    white-space: nowrap;
+}
+
+.ts-xlabels {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 4px;
+}
+
+.ts-xlabels span {
+    font-size: 9px;
+    color: #9CA3AF;
+}
